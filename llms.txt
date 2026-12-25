@@ -1,0 +1,19 @@
+# learning-marketplace-weekly-digest
+
+> Schedule a Java service that selects weekly course marketplace updates and prepares an order handoff digest.
+
+## What this repository proves
+
+User outcome: A tested course-marketplace digest policy and a runnable HTTP endpoint that can move between schedulers.
+Use case: marketplace-weekly-digest
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.cron.create`
+
+Infrai capabilities used: cron.create
+Runnable entry points: see README.md
+Verification sources: `src/test/java/education/marketplace/service/WeeklyDigestServiceTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
